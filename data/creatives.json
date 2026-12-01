@@ -1,6 +1,6 @@
 {
   "source": "Meta(image_url)+TikTok",
-  "updated": "2026-11-30T18:54:05.946Z",
+  "updated": "2026-12-01T16:48:13.814Z",
   "months": {
     "2026-01": {
       "FLORATIL": {
@@ -4798,8 +4798,18 @@
             "ctr": 13.33
           },
           {
-            "thumbnail": "assets/creatives/2026-09/aacfda287950c5f6.jpg",
-            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 3_Isotónico_baby",
+            "thumbnail": "assets/creatives/2026-09/023d84b106909164.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post4_Isotonico",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-09/08ea0cb98a79df15.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 5_Hipertónico_baby",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -4828,18 +4838,8 @@
             "ctr": 0
           },
           {
-            "thumbnail": "assets/creatives/2026-09/0c64282f7569c3fc.jpg",
-            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 6_Isotónico_baby",
-            "spend": 0,
-            "impressions": 0,
-            "clicks": 0,
-            "cpm": 0,
-            "cpc": 0,
-            "ctr": 0
-          },
-          {
-            "thumbnail": "assets/creatives/2026-09/08ea0cb98a79df15.jpg",
-            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 5_Hipertónico_baby",
+            "thumbnail": "assets/creatives/2026-09/aacfda287950c5f6.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 3_Isotónico_baby",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -4986,8 +4986,8 @@
             "ctr": 12.91
           },
           {
-            "thumbnail": "assets/creatives/2026-09/4222a223f79121ab.jpg",
-            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD3",
+            "thumbnail": "assets/creatives/2026-09/1d6f0b31ec9b87e6.jpg",
+            "ad_name": "Dic26_AXONPHARMA_Floratil_Traffic_Navidad2",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -4996,8 +4996,8 @@
             "ctr": 0
           },
           {
-            "thumbnail": "assets/creatives/2026-09/a116bfd441cf7232.jpg",
-            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD2",
+            "thumbnail": "assets/creatives/2026-09/983fb585bd1f994c.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 2",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -5006,8 +5006,8 @@
             "ctr": 0
           },
           {
-            "thumbnail": "assets/creatives/2026-09/631db24096765d2f.jpg",
-            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD1",
+            "thumbnail": "assets/creatives/2026-09/49927e1a0c485189.jpg",
+            "ad_name": "Dic26_AXONPHARMA_Floratil_Traffic_Navidad1",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -5026,8 +5026,8 @@
             "ctr": 0
           },
           {
-            "thumbnail": "assets/creatives/2026-09/3ffeeaba54c44dc4.jpg",
-            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 6",
+            "thumbnail": "assets/creatives/2026-09/4222a223f79121ab.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD3",
             "spend": 0,
             "impressions": 0,
             "clicks": 0,
@@ -5528,42 +5528,42 @@
           {
             "thumbnail": "assets/creatives/2026-11/c405c698595c8d5c.jpg",
             "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_ANTIOQUIA_Unidrogas_Traffic_03-31Sep_Video 2",
-            "spend": 1004211,
-            "impressions": 186457,
-            "clicks": 17914,
-            "cpm": 5385.75,
-            "cpc": 56.06,
-            "ctr": 9.61
+            "spend": 1044344,
+            "impressions": 196542,
+            "clicks": 18494,
+            "cpm": 5313.59,
+            "cpc": 56.47,
+            "ctr": 9.41
           },
           {
             "thumbnail": "assets/creatives/2026-11/0a4a2161bad046b1.jpg",
             "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_ANTIOQUIA_Unidrogas_Traffic_03-31Sep_Video 1",
-            "spend": 225877,
-            "impressions": 51366,
-            "clicks": 4668,
-            "cpm": 4397.4,
-            "cpc": 48.39,
-            "ctr": 9.09
+            "spend": 234934,
+            "impressions": 53362,
+            "clicks": 4863,
+            "cpm": 4402.65,
+            "cpc": 48.31,
+            "ctr": 9.11
           },
           {
             "thumbnail": "assets/creatives/2026-11/39b2c60a5165f585.jpg",
             "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Nacional_Cruz Verde_Traffic_03-30Sep_Video 2",
-            "spend": 257124,
-            "impressions": 46837,
+            "spend": 257275,
+            "impressions": 46863,
             "clicks": 3818,
-            "cpm": 5489.76,
-            "cpc": 67.35,
+            "cpm": 5489.94,
+            "cpc": 67.38,
             "ctr": 8.15
           },
           {
             "thumbnail": "assets/creatives/2026-11/2970009b89d7efc9.jpg",
             "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Atlantico_Unidrogas_Traffic_03-31Sep_Video 2",
-            "spend": 533626,
-            "impressions": 95629,
-            "clicks": 7772,
-            "cpm": 5580.17,
-            "cpc": 68.66,
-            "ctr": 8.13
+            "spend": 542396,
+            "impressions": 97066,
+            "clicks": 7863,
+            "cpm": 5587.91,
+            "cpc": 68.98,
+            "ctr": 8.1
           },
           {
             "thumbnail": "assets/creatives/2026-11/aadd0fdf7cb2f0c3.jpg",
@@ -5578,12 +5578,12 @@
           {
             "thumbnail": "assets/creatives/2026-11/a9aaf979e8a58c22.jpg",
             "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Nacional_Farmatodo_Traffic_03-31Sep_Video 1",
-            "spend": 417389,
-            "impressions": 105259,
-            "clicks": 7751,
-            "cpm": 3965.35,
-            "cpc": 53.85,
-            "ctr": 7.36
+            "spend": 441974,
+            "impressions": 111728,
+            "clicks": 8102,
+            "cpm": 3955.8,
+            "cpc": 54.55,
+            "ctr": 7.25
           }
         ],
         "TikTok": [
@@ -5591,9 +5591,9 @@
             "thumbnail": "assets/creatives/2026-11/d16fdefdc1475ee0.jpg",
             "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_Post 1",
             "spend": 2107594,
-            "impressions": 509880,
+            "impressions": 509881,
             "clicks": 137128,
-            "cpm": 4133.51,
+            "cpm": 4133.5,
             "cpc": 15.37,
             "ctr": 26.89
           },
@@ -5611,9 +5611,9 @@
             "thumbnail": "assets/creatives/2026-11/edc552d9bb413c9c.jpg",
             "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_$880_3897_1",
             "spend": 1292342,
-            "impressions": 435242,
+            "impressions": 435253,
             "clicks": 85053,
-            "cpm": 2969.25,
+            "cpm": 2969.17,
             "cpc": 15.19,
             "ctr": 19.54
           },
@@ -5631,8 +5631,8 @@
             "thumbnail": "assets/creatives/2026-11/ea1983a26c3eb2af.jpg",
             "ad_name": "Oct26_AXONPHARMA_ACerumen_Baby_Traffic_$880_3897_1",
             "spend": 244454,
-            "impressions": 309780,
-            "clicks": 18991,
+            "impressions": 309782,
+            "clicks": 18992,
             "cpm": 789.12,
             "cpc": 12.87,
             "ctr": 6.13
@@ -5654,21 +5654,21 @@
           {
             "thumbnail": "assets/creatives/2026-11/15a6d853cd503df8.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_NACIONAL_Farmatodo_Awareness_COLABORACION",
-            "spend": 600521,
-            "impressions": 804106,
-            "clicks": 4993,
-            "cpm": 746.82,
-            "cpc": 120.27,
+            "spend": 609860,
+            "impressions": 814502,
+            "clicks": 5052,
+            "cpm": 748.75,
+            "cpc": 120.72,
             "ctr": 0.62
           },
           {
             "thumbnail": "assets/creatives/2026-11/59b8bfd76c6170b3.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_BABY_NACIONAL_Farmatodo_Awareness_COLABORACION",
-            "spend": 1116686,
-            "impressions": 1519957,
-            "clicks": 8932,
-            "cpm": 734.68,
-            "cpc": 125.02,
+            "spend": 1181442,
+            "impressions": 1590763,
+            "clicks": 9332,
+            "cpm": 742.69,
+            "cpc": 126.6,
             "ctr": 0.59
           }
         ],
@@ -5676,22 +5676,22 @@
           {
             "thumbnail": "assets/creatives/2026-11/0a7032f4fa3cbc66.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_ANTIOQUIA_Unidrogas_Traffic_Video 2",
-            "spend": 132875,
-            "impressions": 21658,
-            "clicks": 2095,
-            "cpm": 6135.15,
-            "cpc": 63.42,
-            "ctr": 9.67
+            "spend": 137524,
+            "impressions": 22274,
+            "clicks": 2161,
+            "cpm": 6174.19,
+            "cpc": 63.64,
+            "ctr": 9.7
           },
           {
             "thumbnail": "assets/creatives/2026-11/61dcd4d1bcc5b9f1.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_BABY_ANTIOQUIA_Unidrogas_Traffic_Video 2",
-            "spend": 571420,
-            "impressions": 128157,
-            "clicks": 10133,
-            "cpm": 4458.75,
-            "cpc": 56.39,
-            "ctr": 7.91
+            "spend": 573883,
+            "impressions": 128641,
+            "clicks": 10154,
+            "cpm": 4461.12,
+            "cpc": 56.52,
+            "ctr": 7.89
           },
           {
             "thumbnail": "assets/creatives/2026-11/44c30dc6b1982aa0.jpg",
@@ -5716,22 +5716,22 @@
           {
             "thumbnail": "assets/creatives/2026-11/8c4da110c33ceca0.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_NACIONAL_LaRebaja_Traffic_Video 2",
-            "spend": 313523,
-            "impressions": 61021,
-            "clicks": 4519,
-            "cpm": 5137.95,
+            "spend": 313813,
+            "impressions": 61057,
+            "clicks": 4523,
+            "cpm": 5139.67,
             "cpc": 69.38,
             "ctr": 7.41
           },
           {
             "thumbnail": "assets/creatives/2026-11/b2ee2db129420926.jpg",
             "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_ATLANTICO_Unidrogas_Traffic_Video 1",
-            "spend": 186153,
-            "impressions": 37224,
-            "clicks": 2726,
-            "cpm": 5000.89,
-            "cpc": 68.29,
-            "ctr": 7.32
+            "spend": 193186,
+            "impressions": 38626,
+            "clicks": 2809,
+            "cpm": 5001.45,
+            "cpc": 68.77,
+            "ctr": 7.27
           }
         ],
         "TikTok": [
@@ -5749,9 +5749,9 @@
             "thumbnail": "assets/creatives/2026-11/43485c951605e775.jpg",
             "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 1_Isotónico",
             "spend": 274208,
-            "impressions": 104587,
+            "impressions": 104588,
             "clicks": 31414,
-            "cpm": 2621.82,
+            "cpm": 2621.79,
             "cpc": 8.73,
             "ctr": 30.04
           },
@@ -5759,9 +5759,9 @@
             "thumbnail": "assets/creatives/2026-11/56b9d6ee6df2f0d3.jpg",
             "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post4_Isotonico",
             "spend": 740278,
-            "impressions": 176095,
-            "clicks": 47824,
-            "cpm": 4203.86,
+            "impressions": 176098,
+            "clicks": 47823,
+            "cpm": 4203.78,
             "cpc": 15.48,
             "ctr": 27.16
           },
@@ -5779,9 +5779,9 @@
             "thumbnail": "assets/creatives/2026-11/8cded91456629eb2.jpg",
             "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 2_Hipertónico_baby",
             "spend": 155420,
-            "impressions": 83526,
+            "impressions": 83527,
             "clicks": 21152,
-            "cpm": 1860.74,
+            "cpm": 1860.72,
             "cpc": 7.35,
             "ctr": 25.32
           },
@@ -5789,9 +5789,9 @@
             "thumbnail": "assets/creatives/2026-11/252b7b43a0917caf.jpg",
             "ad_name": "Oct26_AXONPHARMA_Marimer_Traffic_$1694,83_7506_Post1_Baby",
             "spend": 3400658,
-            "impressions": 998144,
-            "clicks": 219893,
-            "cpm": 3406.98,
+            "impressions": 998142,
+            "clicks": 219892,
+            "cpm": 3406.99,
             "cpc": 15.47,
             "ctr": 22.03
           }
@@ -5802,123 +5802,123 @@
           {
             "thumbnail": "assets/creatives/2026-11/b6f018cb79fffe37.jpg",
             "ad_name": "Nov26_CO_AxonPharma_FLORATIL_BABY_CRUZ VERDE_CruzVerde_Traffic_13-30Nov_VideoNavidad2",
-            "spend": 337998,
-            "impressions": 46922,
-            "clicks": 6112,
-            "cpm": 7203.4,
-            "cpc": 55.3,
+            "spend": 340115,
+            "impressions": 47168,
+            "clicks": 6147,
+            "cpm": 7210.71,
+            "cpc": 55.33,
             "ctr": 13.03
-          },
-          {
-            "thumbnail": "assets/creatives/2026-11/c2c6dddf565dddcd.jpg",
-            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_BABY_CRUZ VERDE_CruzVerde_Traffic_13-30Nov_VideoNavidad1",
-            "spend": 579283,
-            "impressions": 78719,
-            "clicks": 9744,
-            "cpm": 7358.87,
-            "cpc": 59.45,
-            "ctr": 12.38
           },
           {
             "thumbnail": "assets/creatives/2026-11/09a21465d8cbc9f5.jpg",
             "ad_name": "Nov_CO_AxonPharma_FLORATIL_BABY_BOGOTA_Unidrogas_Traffic_13-30Nov_VideoNavidad2",
-            "spend": 96654,
-            "impressions": 17053,
-            "clicks": 2089,
-            "cpm": 5667.86,
-            "cpc": 46.27,
+            "spend": 96773,
+            "impressions": 17073,
+            "clicks": 2092,
+            "cpm": 5668.19,
+            "cpc": 46.26,
             "ctr": 12.25
+          },
+          {
+            "thumbnail": "assets/creatives/2026-11/c2c6dddf565dddcd.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_BABY_CRUZ VERDE_CruzVerde_Traffic_13-30Nov_VideoNavidad1",
+            "spend": 638546,
+            "impressions": 86377,
+            "clicks": 10521,
+            "cpm": 7392.55,
+            "cpc": 60.69,
+            "ctr": 12.18
           },
           {
             "thumbnail": "assets/creatives/2026-11/ebb1e5b1edd278a3.jpg",
             "ad_name": "Oct26_CO_AxonPharma_FLORATIL_ADULTO_BOGOTA_Cruzverde_Traffic_06-31Oct_Video 1",
-            "spend": 32708,
-            "impressions": 4625,
-            "clicks": 555,
-            "cpm": 7072,
-            "cpc": 58.93,
-            "ctr": 12
+            "spend": 39913,
+            "impressions": 5588,
+            "clicks": 650,
+            "cpm": 7142.63,
+            "cpc": 61.4,
+            "ctr": 11.63
           },
           {
             "thumbnail": "assets/creatives/2026-11/979dccae59df9f6a.jpg",
             "ad_name": "Nov26_CO_AxonPharma_FLORATIL_ADULTO_ATLANTICO_Unidrogas_Traffic_13-30Nov_VideoNavidad",
-            "spend": 936092,
-            "impressions": 147954,
-            "clicks": 15965,
-            "cpm": 6326.91,
-            "cpc": 58.63,
-            "ctr": 10.79
+            "spend": 992410,
+            "impressions": 156366,
+            "clicks": 16762,
+            "cpm": 6346.71,
+            "cpc": 59.21,
+            "ctr": 10.72
           },
           {
             "thumbnail": "assets/creatives/2026-11/ce97da833a6f85c0.jpg",
             "ad_name": "Nov_CO_AxonPharma_FLORATIL_BABY_BOGOTA_Unidrogas_Traffic_13-30Nov_VideoNavidad1",
-            "spend": 625799,
-            "impressions": 127956,
-            "clicks": 13368,
-            "cpm": 4890.74,
-            "cpc": 46.81,
-            "ctr": 10.45
+            "spend": 638088,
+            "impressions": 129518,
+            "clicks": 13558,
+            "cpm": 4926.64,
+            "cpc": 47.06,
+            "ctr": 10.47
           }
         ],
         "Awareness": [
           {
             "thumbnail": "assets/creatives/2026-11/2914ae692c26fa81.jpg",
             "ad_name": "Colombiano 02",
-            "spend": 972356,
-            "impressions": 1304798,
-            "clicks": 14119,
-            "cpm": 745.22,
-            "cpc": 68.87,
+            "spend": 1033277,
+            "impressions": 1370981,
+            "clicks": 14808,
+            "cpm": 753.68,
+            "cpc": 69.78,
             "ctr": 1.08
           },
           {
             "thumbnail": "assets/creatives/2026-11/02d4e6474139c1e9.jpg",
             "ad_name": "Colombiano 01",
-            "spend": 74121,
-            "impressions": 107208,
-            "clicks": 1012,
-            "cpm": 691.38,
-            "cpc": 73.24,
-            "ctr": 0.94
+            "spend": 74762,
+            "impressions": 107928,
+            "clicks": 1020,
+            "cpm": 692.7,
+            "cpc": 73.3,
+            "ctr": 0.95
           },
           {
             "thumbnail": "assets/creatives/2026-11/a05c102bae258402.jpg",
             "ad_name": "Colombiano 03",
-            "spend": 34901,
-            "impressions": 40699,
-            "clicks": 343,
-            "cpm": 857.54,
-            "cpc": 101.75,
-            "ctr": 0.84
+            "spend": 36495,
+            "impressions": 42450,
+            "clicks": 359,
+            "cpm": 859.72,
+            "cpc": 101.66,
+            "ctr": 0.85
           },
           {
             "thumbnail": "assets/creatives/2026-11/2c5b09f1f272fbd1.jpg",
             "ad_name": "Ad 02",
-            "spend": 311718,
-            "impressions": 469265,
-            "clicks": 3454,
-            "cpm": 664.27,
-            "cpc": 90.25,
+            "spend": 314239,
+            "impressions": 472105,
+            "clicks": 3484,
+            "cpm": 665.61,
+            "cpc": 90.19,
             "ctr": 0.74
           },
           {
             "thumbnail": "assets/creatives/2026-11/84ceabc20e5d2854.jpg",
             "ad_name": "Ad 01",
-            "spend": 60547,
-            "impressions": 79206,
-            "clicks": 482,
-            "cpm": 764.42,
-            "cpc": 125.62,
+            "spend": 61383,
+            "impressions": 80145,
+            "clicks": 488,
+            "cpm": 765.9,
+            "cpc": 125.78,
             "ctr": 0.61
           },
           {
             "thumbnail": "assets/creatives/2026-11/fa0dd4de21a66be7.jpg",
             "ad_name": "Ad 03",
-            "spend": 260835,
-            "impressions": 348398,
-            "clicks": 2016,
-            "cpm": 748.67,
-            "cpc": 129.38,
+            "spend": 271158,
+            "impressions": 359898,
+            "clicks": 2084,
+            "cpm": 753.43,
+            "cpc": 130.11,
             "ctr": 0.58
           }
         ],
@@ -5926,62 +5926,526 @@
           {
             "thumbnail": "assets/creatives/2026-11/2b709abefb1f7a9f.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD3",
-            "spend": 1416564,
-            "impressions": 287741,
-            "clicks": 109252,
-            "cpm": 4923.05,
+            "spend": 1425304,
+            "impressions": 289248,
+            "clicks": 109887,
+            "cpm": 4927.62,
             "cpc": 12.97,
-            "ctr": 37.97
+            "ctr": 37.99
           },
           {
             "thumbnail": "assets/creatives/2026-11/d3a300e85f0068e9.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD1",
-            "spend": 11810362,
-            "impressions": 2581814,
-            "clicks": 902428,
-            "cpm": 4574.44,
+            "spend": 11933520,
+            "impressions": 2606608,
+            "clicks": 911898,
+            "cpm": 4578.18,
             "cpc": 13.09,
-            "ctr": 34.95
+            "ctr": 34.98
           },
           {
             "thumbnail": "assets/creatives/2026-11/78a4419e183ed402.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD2",
-            "spend": 713678,
-            "impressions": 174047,
-            "clicks": 55755,
-            "cpm": 4100.49,
-            "cpc": 12.8,
-            "ctr": 32.03
+            "spend": 737770,
+            "impressions": 179216,
+            "clicks": 57497,
+            "cpm": 4116.65,
+            "cpc": 12.83,
+            "ctr": 32.08
           },
           {
             "thumbnail": "assets/creatives/2026-11/704b39b6f363aa70.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 1",
-            "spend": 45638,
-            "impressions": 25695,
-            "clicks": 7713,
-            "cpm": 1776.14,
-            "cpc": 5.92,
-            "ctr": 30.02
+            "spend": 46170,
+            "impressions": 25748,
+            "clicks": 7742,
+            "cpm": 1793.15,
+            "cpc": 5.96,
+            "ctr": 30.07
           },
           {
             "thumbnail": "assets/creatives/2026-11/dc4b4f990bfc771f.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 5",
-            "spend": 28006,
-            "impressions": 15099,
-            "clicks": 4304,
-            "cpm": 1854.82,
-            "cpc": 6.51,
-            "ctr": 28.51
+            "spend": 28120,
+            "impressions": 15104,
+            "clicks": 4309,
+            "cpm": 1861.76,
+            "cpc": 6.53,
+            "ctr": 28.53
           },
           {
             "thumbnail": "assets/creatives/2026-11/82babfcedc41b8b2.jpg",
             "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 2",
-            "spend": 15542,
-            "impressions": 9143,
-            "clicks": 2314,
-            "cpm": 1699.88,
-            "cpc": 6.72,
-            "ctr": 25.31
+            "spend": 15770,
+            "impressions": 9181,
+            "clicks": 2331,
+            "cpm": 1717.68,
+            "cpc": 6.77,
+            "ctr": 25.39
+          }
+        ]
+      }
+    },
+    "2026-12": {
+      "MARIMER": {
+        "Awareness": [
+          {
+            "thumbnail": "assets/creatives/2026-12/2787c7332c4fd924.jpg",
+            "ad_name": "Dic26_CO_AxonPharma_MARIMER_ADULTO_NACIONAL_Farmatodo_Awareness_COLABORACION",
+            "spend": 3861,
+            "impressions": 4901,
+            "clicks": 28,
+            "cpm": 787.8,
+            "cpc": 137.89,
+            "ctr": 0.57
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/1103e2bf96bbf29a.jpg",
+            "ad_name": "Dic26_CO_AxonPharma_MARIMER_BABY_NACIONAL_Farmatodo_Awareness_COLABORACION",
+            "spend": 9491,
+            "impressions": 11891,
+            "clicks": 48,
+            "cpm": 798.17,
+            "cpc": 197.73,
+            "ctr": 0.4
+          }
+        ],
+        "Traffic": [
+          {
+            "thumbnail": "assets/creatives/2026-12/0622d25ad060ed88.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_BABY_ANTIOQUIA_Unidrogas_Traffic_Video 2",
+            "spend": 7751,
+            "impressions": 2054,
+            "clicks": 143,
+            "cpm": 3773.61,
+            "cpc": 54.2,
+            "ctr": 6.96
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/888478aa3ca46349.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_NACIONAL_LaRebaja_Traffic_Video 1",
+            "spend": 970,
+            "impressions": 191,
+            "clicks": 11,
+            "cpm": 5078.53,
+            "cpc": 88.18,
+            "ctr": 5.76
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/9cd5ed19e11bc234.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_ANTIOQUIA_Unidrogas_Traffic_Video 2",
+            "spend": 1072,
+            "impressions": 174,
+            "clicks": 10,
+            "cpm": 6160.92,
+            "cpc": 107.2,
+            "ctr": 5.75
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/212a8ca8f81cbd1d.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_ANTIOQUIA_Unidrogas_Traffic_Video 1",
+            "spend": 6349,
+            "impressions": 1547,
+            "clicks": 87,
+            "cpm": 4104.07,
+            "cpc": 72.98,
+            "ctr": 5.62
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/da70d83dd0efde96.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_NACIONAL_CruzVerde_Traffic_Video 2",
+            "spend": 2162,
+            "impressions": 487,
+            "clicks": 27,
+            "cpm": 4439.43,
+            "cpc": 80.07,
+            "ctr": 5.54
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/50d293d4a0147b2f.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_MARIMER_ADULTO_ATLANTICO_Unidrogas_Traffic_Video 1",
+            "spend": 504,
+            "impressions": 98,
+            "clicks": 5,
+            "cpm": 5142.86,
+            "cpc": 100.8,
+            "ctr": 5.1
+          }
+        ],
+        "TikTok": [
+          {
+            "thumbnail": "assets/creatives/2026-12/3bade7827adc26f0.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 5_Hipertónico_baby",
+            "spend": 4066,
+            "impressions": 791,
+            "clicks": 322,
+            "cpm": 5140.33,
+            "cpc": 12.63,
+            "ctr": 40.71
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/49a61ef2f3b88da8.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post4_Isotonico",
+            "spend": 40850,
+            "impressions": 9214,
+            "clicks": 3327,
+            "cpm": 4433.47,
+            "cpc": 12.28,
+            "ctr": 36.11
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/075348e759d76591.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 2_Hipertónico_baby",
+            "spend": 1520,
+            "impressions": 443,
+            "clicks": 102,
+            "cpm": 3431.15,
+            "cpc": 14.9,
+            "ctr": 23.02
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/e063ff6bb10bde7e.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 1_Isotónico",
+            "spend": 950,
+            "impressions": 702,
+            "clicks": 98,
+            "cpm": 1353.28,
+            "cpc": 9.69,
+            "ctr": 13.96
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/6de56e65f3d06b6c.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 3_Isotónico_baby",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/30f7d932f87d8338.jpg",
+            "ad_name": " Oct26_AXONPHARMA_Marimer_Traffic_Post 6_Isotónico_baby",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          }
+        ]
+      },
+      "A-CERUMEN": {
+        "Traffic": [
+          {
+            "thumbnail": "assets/creatives/2026-12/aaad3488b4adb56e.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Nacional_Farmatodo_Traffic_03-31Sep_Video 2",
+            "spend": 3702,
+            "impressions": 752,
+            "clicks": 68,
+            "cpm": 4922.87,
+            "cpc": 54.44,
+            "ctr": 9.04
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/b016c32a6a0768e9.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_ANTIOQUIA_Unidrogas_Traffic_03-31Sep_Video 2",
+            "spend": 9048,
+            "impressions": 1687,
+            "clicks": 151,
+            "cpm": 5363.37,
+            "cpc": 59.92,
+            "ctr": 8.95
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/ead7f3ce50068ad5.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Nacional_Cruz Verde_Traffic_03-30Sep_Video 1",
+            "spend": 5752,
+            "impressions": 1730,
+            "clicks": 119,
+            "cpm": 3324.86,
+            "cpc": 48.34,
+            "ctr": 6.88
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/acd91559efaef3c6.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Atlantico_Unidrogas_Traffic_03-31Sep_Video 1",
+            "spend": 13665,
+            "impressions": 4217,
+            "clicks": 192,
+            "cpm": 3240.46,
+            "cpc": 71.17,
+            "ctr": 4.55
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/5e5b8a4612cb68f8.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_ANTIOQUIA_Unidrogas_Traffic_03-31Sep_Video 1",
+            "spend": 1598,
+            "impressions": 1752,
+            "clicks": 39,
+            "cpm": 912.1,
+            "cpc": 40.97,
+            "ctr": 2.23
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/f791c403c72ba8ac.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_A-CERUMEN_ADULTO_Nacional_Farmatodo_Traffic_03-31Sep_Video 1",
+            "spend": 884,
+            "impressions": 1307,
+            "clicks": 25,
+            "cpm": 676.36,
+            "cpc": 35.36,
+            "ctr": 1.91
+          }
+        ],
+        "TikTok": [
+          {
+            "thumbnail": "assets/creatives/2026-12/b008ea0d991d52e5.jpg",
+            "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_Post 1",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/f48a68427f62c6e8.jpg",
+            "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_Post 3",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/1c01e0e6fb5fccb1.jpg",
+            "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_Post 2",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/62bb39354cf1ed81.jpg",
+            "ad_name": "Oct26_AXONPHARMA_ACerumen_Traffic_$880_3897_1",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/51b602211b769f55.jpg",
+            "ad_name": "Oct26_AXONPHARMA_ACerumen_Baby_Traffic_$880_3897_1",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/3f1f3940568e8e8f.jpg",
+            "ad_name": "Sep26_AXONPHARMA_ACerumen_Baby_Traffic_$880_3897_1",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          }
+        ]
+      },
+      "FLORATIL": {
+        "Awareness": [
+          {
+            "thumbnail": "assets/creatives/2026-12/7558af0549843aa2.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_ADULTO_NACIONAL_CruzVerde_Awareness_12-30Nov - VIDEO NAVIDAD",
+            "spend": 98,
+            "impressions": 134,
+            "clicks": 2,
+            "cpm": 731.34,
+            "cpc": 49,
+            "ctr": 1.49
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/eec606e999d7c7f9.jpg",
+            "ad_name": "Colombiano 01",
+            "spend": 2886,
+            "impressions": 3505,
+            "clicks": 27,
+            "cpm": 823.4,
+            "cpc": 106.89,
+            "ctr": 0.77
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/e0a3d142dc68221c.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_ADULTO_BOGOTA_Larebaja_Awareness_12-30Nov - VIDEO NAVIDAD",
+            "spend": 112,
+            "impressions": 164,
+            "clicks": 1,
+            "cpm": 682.93,
+            "cpc": 112,
+            "ctr": 0.61
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/730f74ffb7f4c1a6.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_ADULTO_NACIONAL_Farmatodo_Awareness_12-30Nov - VIDEO NAVIDAD",
+            "spend": 1037,
+            "impressions": 1345,
+            "clicks": 8,
+            "cpm": 771,
+            "cpc": 129.63,
+            "ctr": 0.59
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/5fb5788a50051ed0.jpg",
+            "ad_name": "Ad 01",
+            "spend": 5473,
+            "impressions": 6422,
+            "clicks": 38,
+            "cpm": 852.23,
+            "cpc": 144.03,
+            "ctr": 0.59
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/cbdec38fc54f3aa0.jpg",
+            "ad_name": "OOct_CO_AxonPharma_FLORATIL_BABY_NACIONAL_La Rebaja_Awareness_06-31 Oct_Video 1",
+            "spend": 625,
+            "impressions": 772,
+            "clicks": 3,
+            "cpm": 809.59,
+            "cpc": 208.33,
+            "ctr": 0.39
+          }
+        ],
+        "Traffic": [
+          {
+            "thumbnail": "assets/creatives/2026-12/02687abb21fc7b80.jpg",
+            "ad_name": "Nov_CO_AxonPharma_FLORATIL_BABY_BOGOTA_Unidrogas_Traffic_13-30Nov_VideoNavidad2",
+            "spend": 923,
+            "impressions": 183,
+            "clicks": 34,
+            "cpm": 5043.72,
+            "cpc": 27.15,
+            "ctr": 18.58
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/bdaed91e40100a7e.jpg",
+            "ad_name": "Oct26_CO_AxonPharma_FLORATIL_ADULTO_ANTIOQUIA_Unidrogas_Traffic_06-31Oct_Video 1",
+            "spend": 5085,
+            "impressions": 648,
+            "clicks": 74,
+            "cpm": 7847.22,
+            "cpc": 68.72,
+            "ctr": 11.42
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/3c1ab3abb0ffb764.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_BABY_CRUZ VERDE_CruzVerde_Traffic_13-30Nov_VideoNavidad1",
+            "spend": 1940,
+            "impressions": 232,
+            "clicks": 26,
+            "cpm": 8362.07,
+            "cpc": 74.62,
+            "ctr": 11.21
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/88a0e21e69fd96b1.jpg",
+            "ad_name": "Oct26_CO_AxonPharma_FLORATIL_ADULTO_BOGOTA_Cruzverde_Traffic_06-31Oct_Video 1",
+            "spend": 1888,
+            "impressions": 272,
+            "clicks": 25,
+            "cpm": 6941.18,
+            "cpc": 75.52,
+            "ctr": 9.19
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/f839784fc88c5aca.jpg",
+            "ad_name": "Nov26_CO_AxonPharma_FLORATIL_BABY_ATLANTICO_Unidrogas_Traffic_13-30Nov_VideoNavidad1",
+            "spend": 8291,
+            "impressions": 1619,
+            "clicks": 116,
+            "cpm": 5121.06,
+            "cpc": 71.47,
+            "ctr": 7.16
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/3c8eb06f27e4714a.jpg",
+            "ad_name": "Oct26_CO_AxonPharma_FLORATIL_BABY_ANTIOQUIA_Unidrogas_Traffic_06-31Oct_Video 1",
+            "spend": 4816,
+            "impressions": 771,
+            "clicks": 53,
+            "cpm": 6246.43,
+            "cpc": 90.87,
+            "ctr": 6.87
+          }
+        ],
+        "TikTok": [
+          {
+            "thumbnail": "assets/creatives/2026-12/4e563359a9e02766.jpg",
+            "ad_name": "Dic26_AXONPHARMA_Floratil_Traffic_Navidad1",
+            "spend": 100548,
+            "impressions": 20612,
+            "clicks": 8799,
+            "cpm": 4878.13,
+            "cpc": 11.43,
+            "ctr": 42.69
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/09b11439922e0e56.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 5",
+            "spend": 304,
+            "impressions": 62,
+            "clicks": 18,
+            "cpm": 4903.23,
+            "cpc": 16.89,
+            "ctr": 29.03
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/57d960fe2d616019.jpg",
+            "ad_name": "Dic26_AXONPHARMA_Floratil_Traffic_Navidad2",
+            "spend": 228,
+            "impressions": 87,
+            "clicks": 22,
+            "cpm": 2620.69,
+            "cpc": 10.36,
+            "ctr": 25.29
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/e6811818cd5cb6a6.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_Post 2",
+            "spend": 532,
+            "impressions": 276,
+            "clicks": 50,
+            "cpm": 1927.54,
+            "cpc": 10.64,
+            "ctr": 18.12
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/31b1182e2f6e8378.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD3",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
+          },
+          {
+            "thumbnail": "assets/creatives/2026-12/fdd58fe626d026d0.jpg",
+            "ad_name": "Oct26_AXONPHARMA_Floratil_Traffic_AD2",
+            "spend": 0,
+            "impressions": 0,
+            "clicks": 0,
+            "cpm": 0,
+            "cpc": 0,
+            "ctr": 0
           }
         ]
       }
