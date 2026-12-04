@@ -1,6 +1,6 @@
 {
   "source": "Meta adsets + TikTok ads",
-  "updated": "2026-12-04T15:57:29.583Z",
+  "updated": "2026-12-04T23:02:15.254Z",
   "months": {
     "2026-05": {
       "MARIMER": {
@@ -1307,6 +1307,118 @@
       }
     },
     "2026-09": {
+      "A-CERUMEN": {
+        "TikTok": [
+          {
+            "name": "ACerumen Traffic",
+            "impressions": 559438,
+            "link_clicks": 66982,
+            "reach": 0,
+            "clicks": 66982,
+            "ctr": 11.97,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Baby Traffic",
+            "impressions": 369423,
+            "link_clicks": 42713,
+            "reach": 0,
+            "clicks": 42713,
+            "ctr": 11.56,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Post 1",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosTele",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:Momentos",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosRisas",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Baby Traffic Contenido:Madres",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Post 3",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Post 2",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic 2",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic 1",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic 3",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          }
+        ]
+      },
       "MARIMER": {
         "TikTok": [
           {
@@ -1530,38 +1642,58 @@
             "hasReach": false
           }
         ]
-      },
+      }
+    },
+    "2026-10": {
       "A-CERUMEN": {
         "TikTok": [
           {
             "name": "ACerumen Traffic",
-            "impressions": 559438,
-            "link_clicks": 66982,
+            "impressions": 1146758,
+            "link_clicks": 178153,
             "reach": 0,
-            "clicks": 66982,
-            "ctr": 11.97,
+            "clicks": 178153,
+            "ctr": 15.54,
             "hasReach": false
           },
           {
             "name": "ACerumen Baby Traffic",
-            "impressions": 369423,
-            "link_clicks": 42713,
+            "impressions": 753006,
+            "link_clicks": 105527,
             "reach": 0,
-            "clicks": 42713,
-            "ctr": 11.56,
+            "clicks": 105527,
+            "ctr": 14.01,
             "hasReach": false
           },
           {
             "name": "ACerumen Traffic Post 1",
-            "impressions": 0,
-            "link_clicks": 0,
+            "impressions": 478425,
+            "link_clicks": 74512,
             "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
+            "clicks": 74512,
+            "ctr": 15.57,
             "hasReach": false
           },
           {
             "name": "ACerumen Traffic Post 3",
+            "impressions": 115812,
+            "link_clicks": 21978,
+            "reach": 0,
+            "clicks": 21978,
+            "ctr": 18.98,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Post 2",
+            "impressions": 47177,
+            "link_clicks": 8635,
+            "reach": 0,
+            "clicks": 8635,
+            "ctr": 18.3,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosTele",
             "impressions": 0,
             "link_clicks": 0,
             "reach": 0,
@@ -1570,7 +1702,25 @@
             "hasReach": false
           },
           {
-            "name": "ACerumen Traffic Post 2",
+            "name": "ACerumen Traffic Contenido:Momentos",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosRisas",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Baby Traffic Contenido:Madres",
             "impressions": 0,
             "link_clicks": 0,
             "reach": 0,
@@ -1604,20 +1754,9 @@
             "clicks": 0,
             "ctr": 0,
             "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 4",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
           }
         ]
-      }
-    },
-    "2026-10": {
+      },
       "MARIMER": {
         "TikTok": [
           {
@@ -1841,91 +1980,6 @@
             "hasReach": false
           }
         ]
-      },
-      "A-CERUMEN": {
-        "TikTok": [
-          {
-            "name": "ACerumen Traffic",
-            "impressions": 1146758,
-            "link_clicks": 178153,
-            "reach": 0,
-            "clicks": 178153,
-            "ctr": 15.54,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Baby Traffic",
-            "impressions": 753006,
-            "link_clicks": 105527,
-            "reach": 0,
-            "clicks": 105527,
-            "ctr": 14.01,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic Post 1",
-            "impressions": 478425,
-            "link_clicks": 74512,
-            "reach": 0,
-            "clicks": 74512,
-            "ctr": 15.57,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic Post 3",
-            "impressions": 115812,
-            "link_clicks": 21978,
-            "reach": 0,
-            "clicks": 21978,
-            "ctr": 18.98,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic Post 2",
-            "impressions": 47177,
-            "link_clicks": 8635,
-            "reach": 0,
-            "clicks": 8635,
-            "ctr": 18.3,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 2",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 1",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 3",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 4",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
-          }
-        ]
       }
     },
     "2026-11": {
@@ -2051,6 +2105,42 @@
             "hasReach": false
           },
           {
+            "name": "ACerumen Traffic Contenido:MomentosTele",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:Momentos",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosRisas",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Baby Traffic Contenido:Madres",
+            "impressions": 0,
+            "link_clicks": 0,
+            "reach": 0,
+            "clicks": 0,
+            "ctr": 0,
+            "hasReach": false
+          },
+          {
             "name": "ACerumen Traffic 2",
             "impressions": 0,
             "link_clicks": 0,
@@ -2070,15 +2160,6 @@
           },
           {
             "name": "ACerumen Traffic 3",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 4",
             "impressions": 0,
             "link_clicks": 0,
             "reach": 0,
@@ -2659,38 +2740,38 @@
         "Traffic": [
           {
             "name": "A-CERUMEN ADULTO ATLANTICO Unidrogas",
-            "impressions": 46879,
-            "link_clicks": 1872,
-            "reach": 39241,
-            "clicks": 2081,
-            "ctr": 4.44,
+            "impressions": 49625,
+            "link_clicks": 2043,
+            "reach": 41324,
+            "clicks": 2280,
+            "ctr": 4.59,
             "hasReach": true
           },
           {
             "name": "A-CERUMEN ADULTO ANTIOQUIA Unidrogas",
-            "impressions": 37393,
-            "link_clicks": 1893,
-            "reach": 33087,
-            "clicks": 2056,
-            "ctr": 5.5,
+            "impressions": 39292,
+            "link_clicks": 2068,
+            "reach": 34446,
+            "clicks": 2252,
+            "ctr": 5.73,
             "hasReach": true
           },
           {
             "name": "A-CERUMEN ADULTO Nacional CruzVerde",
-            "impressions": 26277,
-            "link_clicks": 1219,
-            "reach": 23506,
-            "clicks": 1344,
-            "ctr": 5.11,
+            "impressions": 27036,
+            "link_clicks": 1298,
+            "reach": 24142,
+            "clicks": 1433,
+            "ctr": 5.3,
             "hasReach": true
           },
           {
             "name": "A-CERUMEN ADULTO NACIONAL Farmatodo",
-            "impressions": 15802,
-            "link_clicks": 857,
-            "reach": 14044,
-            "clicks": 913,
-            "ctr": 5.78,
+            "impressions": 16904,
+            "link_clicks": 939,
+            "reach": 15023,
+            "clicks": 1006,
+            "ctr": 5.95,
             "hasReach": true
           },
           {
@@ -2733,7 +2814,43 @@
         "TikTok": [
           {
             "name": "ACerumen Traffic Post 1",
-            "impressions": 0,
+            "impressions": 7748,
+            "link_clicks": 884,
+            "reach": 0,
+            "clicks": 884,
+            "ctr": 11.41,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:Momentos",
+            "impressions": 4474,
+            "link_clicks": 259,
+            "reach": 0,
+            "clicks": 259,
+            "ctr": 5.79,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Baby Traffic Contenido:Madres",
+            "impressions": 935,
+            "link_clicks": 182,
+            "reach": 0,
+            "clicks": 182,
+            "ctr": 19.47,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosRisas",
+            "impressions": 67,
+            "link_clicks": 8,
+            "reach": 0,
+            "clicks": 8,
+            "ctr": 11.94,
+            "hasReach": false
+          },
+          {
+            "name": "ACerumen Traffic Contenido:MomentosTele",
+            "impressions": 4,
             "link_clicks": 0,
             "reach": 0,
             "clicks": 0,
@@ -2802,15 +2919,6 @@
             "clicks": 0,
             "ctr": 0,
             "hasReach": false
-          },
-          {
-            "name": "ACerumen Traffic 4",
-            "impressions": 0,
-            "link_clicks": 0,
-            "reach": 0,
-            "clicks": 0,
-            "ctr": 0,
-            "hasReach": false
           }
         ]
       },
@@ -2818,93 +2926,93 @@
         "Traffic": [
           {
             "name": "MARIMER BABY NACIONAL Farmatodo",
-            "impressions": 34733,
-            "link_clicks": 1583,
-            "reach": 28447,
-            "clicks": 1754,
-            "ctr": 5.05,
+            "impressions": 37271,
+            "link_clicks": 1735,
+            "reach": 29839,
+            "clicks": 1916,
+            "ctr": 5.14,
             "hasReach": true
           },
           {
             "name": "MARIMER BABY NACIONAL CruzVerde",
-            "impressions": 27955,
-            "link_clicks": 1618,
-            "reach": 22923,
-            "clicks": 1751,
-            "ctr": 6.26,
+            "impressions": 30102,
+            "link_clicks": 1781,
+            "reach": 24319,
+            "clicks": 1921,
+            "ctr": 6.38,
             "hasReach": true
           },
           {
             "name": "MARIMER ADULTOS NACIONAL CruzVerde",
-            "impressions": 20151,
-            "link_clicks": 1024,
-            "reach": 16840,
-            "clicks": 1156,
-            "ctr": 5.74,
+            "impressions": 21932,
+            "link_clicks": 1129,
+            "reach": 18189,
+            "clicks": 1277,
+            "ctr": 5.82,
             "hasReach": true
           },
           {
             "name": "MARIMER ADULTOS NACIONAL LaRebaja",
-            "impressions": 18118,
-            "link_clicks": 1024,
-            "reach": 13834,
-            "clicks": 1133,
-            "ctr": 6.25,
+            "impressions": 19594,
+            "link_clicks": 1132,
+            "reach": 14668,
+            "clicks": 1254,
+            "ctr": 6.4,
             "hasReach": true
           },
           {
             "name": "MARIMER BABY ANTIOQUIA Unidrogas",
-            "impressions": 16056,
-            "link_clicks": 1061,
-            "reach": 12344,
-            "clicks": 1100,
-            "ctr": 6.85,
+            "impressions": 17209,
+            "link_clicks": 1124,
+            "reach": 13058,
+            "clicks": 1172,
+            "ctr": 6.81,
             "hasReach": true
           },
           {
             "name": "MARIMER ADULTOS ANTIOQUIA Unidrogas",
-            "impressions": 12341,
-            "link_clicks": 736,
-            "reach": 10608,
-            "clicks": 808,
-            "ctr": 6.55,
+            "impressions": 13253,
+            "link_clicks": 832,
+            "reach": 11420,
+            "clicks": 911,
+            "ctr": 6.87,
             "hasReach": true
           },
           {
             "name": "MARIMER BABY ATLANTICO Unidrogas",
-            "impressions": 6743,
-            "link_clicks": 407,
-            "reach": 5765,
-            "clicks": 438,
-            "ctr": 6.5,
+            "impressions": 7160,
+            "link_clicks": 439,
+            "reach": 6127,
+            "clicks": 472,
+            "ctr": 6.59,
             "hasReach": true
           },
           {
             "name": "MARIMER ADULTOS ATLANTICO Unidrogas",
-            "impressions": 6326,
-            "link_clicks": 372,
-            "reach": 5292,
-            "clicks": 421,
-            "ctr": 6.66,
+            "impressions": 7147,
+            "link_clicks": 411,
+            "reach": 5991,
+            "clicks": 470,
+            "ctr": 6.58,
             "hasReach": true
           }
         ],
         "Awareness": [
           {
             "name": "MARIMER BABY NACIONAL COLABORACION",
-            "impressions": 129931,
-            "link_clicks": 46,
-            "reach": 112543,
-            "clicks": 755,
-            "ctr": 0.58,
+            "impressions": 143356,
+            "link_clicks": 50,
+            "reach": 122693,
+            "clicks": 840,
+            "ctr": 0.59,
             "hasReach": true
           },
           {
             "name": "MARIMER ADULTO NACIONAL COLABORACION",
-            "impressions": 65140,
+            "impressions": 71266,
             "link_clicks": 13,
-            "reach": 57474,
-            "clicks": 388,
+            "reach": 60733,
+            "clicks": 429,
             "ctr": 0.6,
             "hasReach": true
           }
@@ -2912,38 +3020,38 @@
         "TikTok": [
           {
             "name": "Oct26 AXONPHARMA Marimer Traffic Post4 Isotonico",
-            "impressions": 236048,
-            "link_clicks": 24616,
+            "impressions": 282565,
+            "link_clicks": 27143,
             "reach": 0,
-            "clicks": 24616,
-            "ctr": 10.43,
+            "clicks": 27143,
+            "ctr": 9.61,
             "hasReach": false
           },
           {
             "name": "Oct26 AXONPHARMA Marimer Traffic Post 1 Isotónico",
-            "impressions": 20446,
-            "link_clicks": 1741,
+            "impressions": 23101,
+            "link_clicks": 1857,
             "reach": 0,
-            "clicks": 1741,
-            "ctr": 8.52,
+            "clicks": 1857,
+            "ctr": 8.04,
             "hasReach": false
           },
           {
             "name": "Oct26 AXONPHARMA Marimer Traffic Post 2 Hipertónico baby",
-            "impressions": 12864,
-            "link_clicks": 4260,
+            "impressions": 17100,
+            "link_clicks": 5724,
             "reach": 0,
-            "clicks": 4260,
-            "ctr": 33.12,
+            "clicks": 5724,
+            "ctr": 33.47,
             "hasReach": false
           },
           {
             "name": "Oct26 AXONPHARMA Marimer Traffic Post 5 Hipertónico baby",
-            "impressions": 9718,
-            "link_clicks": 2440,
+            "impressions": 10846,
+            "link_clicks": 2514,
             "reach": 0,
-            "clicks": 2440,
-            "ctr": 25.11,
+            "clicks": 2514,
+            "ctr": 23.18,
             "hasReach": false
           },
           {
@@ -3024,213 +3132,213 @@
         "Traffic": [
           {
             "name": "FLORATIL ADULTOS BOGOTA CruzVerde",
-            "impressions": 25423,
-            "link_clicks": 1645,
-            "reach": 20785,
-            "clicks": 1681,
-            "ctr": 6.61,
+            "impressions": 26939,
+            "link_clicks": 1794,
+            "reach": 21519,
+            "clicks": 1838,
+            "ctr": 6.82,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTOS ATLANTICO Unidrogas",
-            "impressions": 24529,
-            "link_clicks": 1661,
-            "reach": 20236,
-            "clicks": 1736,
-            "ctr": 7.08,
+            "impressions": 26077,
+            "link_clicks": 1830,
+            "reach": 21179,
+            "clicks": 1915,
+            "ctr": 7.34,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES ANTIOQUIA Unidrogas",
-            "impressions": 22791,
-            "link_clicks": 1443,
-            "reach": 18936,
-            "clicks": 1521,
-            "ctr": 6.67,
+            "impressions": 23969,
+            "link_clicks": 1572,
+            "reach": 19311,
+            "clicks": 1651,
+            "ctr": 6.89,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTOS ANTIOQUIA Unidrogas",
-            "impressions": 21319,
-            "link_clicks": 1540,
-            "reach": 17612,
-            "clicks": 1580,
-            "ctr": 7.41,
+            "impressions": 22739,
+            "link_clicks": 1655,
+            "reach": 18723,
+            "clicks": 1707,
+            "ctr": 7.51,
             "hasReach": true
           },
           {
             "name": "FLORATIL PADRES BABY ATLANTICO Unidrogas",
-            "impressions": 21050,
-            "link_clicks": 1451,
-            "reach": 15411,
-            "clicks": 1556,
-            "ctr": 7.39,
+            "impressions": 22644,
+            "link_clicks": 1589,
+            "reach": 16423,
+            "clicks": 1698,
+            "ctr": 7.5,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES BOGOTA CRUZ VERDE",
-            "impressions": 18278,
-            "link_clicks": 1901,
-            "reach": 14074,
-            "clicks": 2000,
-            "ctr": 10.94,
+            "impressions": 19725,
+            "link_clicks": 2081,
+            "reach": 14928,
+            "clicks": 2186,
+            "ctr": 11.08,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTOS NACIONAL Copservir",
-            "impressions": 12044,
-            "link_clicks": 693,
-            "reach": 10824,
-            "clicks": 711,
-            "ctr": 5.9,
+            "impressions": 12890,
+            "link_clicks": 779,
+            "reach": 11433,
+            "clicks": 802,
+            "ctr": 6.22,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES NACIONAL Unidrogas",
-            "impressions": 10165,
-            "link_clicks": 825,
-            "reach": 8968,
-            "clicks": 847,
-            "ctr": 8.33,
+            "impressions": 11114,
+            "link_clicks": 963,
+            "reach": 9665,
+            "clicks": 988,
+            "ctr": 8.89,
             "hasReach": true
           }
         ],
         "Awareness": [
           {
             "name": "FLORATIL COLABORACIONDIARIOS",
-            "impressions": 256937,
+            "impressions": 281593,
             "link_clicks": 2,
-            "reach": 212105,
-            "clicks": 1906,
+            "reach": 227437,
+            "clicks": 2083,
             "ctr": 0.74,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES NACIONAL CruzVerde",
-            "impressions": 69547,
-            "link_clicks": 31,
-            "reach": 65176,
-            "clicks": 222,
-            "ctr": 0.32,
+            "impressions": 76586,
+            "link_clicks": 33,
+            "reach": 71670,
+            "clicks": 252,
+            "ctr": 0.33,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTO NACIONAL Cruzverde",
-            "impressions": 68321,
-            "link_clicks": 38,
-            "reach": 61350,
-            "clicks": 215,
+            "impressions": 76014,
+            "link_clicks": 40,
+            "reach": 68762,
+            "clicks": 238,
             "ctr": 0.31,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTO ATLANTICO Unidrogas",
-            "impressions": 65443,
-            "link_clicks": 50,
-            "reach": 55965,
-            "clicks": 182,
+            "impressions": 72808,
+            "link_clicks": 53,
+            "reach": 61638,
+            "clicks": 204,
             "ctr": 0.28,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES ATLANTICO Unidrogas",
-            "impressions": 65266,
-            "link_clicks": 46,
-            "reach": 52053,
-            "clicks": 130,
+            "impressions": 71498,
+            "link_clicks": 49,
+            "reach": 56282,
+            "clicks": 141,
             "ctr": 0.2,
             "hasReach": true
           },
           {
-            "name": "FLORATIL BABY PADRES ANTIOQUIA Unidrogas",
-            "impressions": 63174,
-            "link_clicks": 54,
-            "reach": 51146,
-            "clicks": 112,
-            "ctr": 0.18,
+            "name": "FLORATIL ADULTO ANTIOQUIA Unidrogas",
+            "impressions": 69666,
+            "link_clicks": 49,
+            "reach": 58658,
+            "clicks": 199,
+            "ctr": 0.29,
             "hasReach": true
           },
           {
-            "name": "FLORATIL ADULTO ANTIOQUIA Unidrogas",
-            "impressions": 63095,
-            "link_clicks": 44,
-            "reach": 53133,
-            "clicks": 178,
-            "ctr": 0.28,
+            "name": "FLORATIL BABY PADRES ANTIOQUIA Unidrogas",
+            "impressions": 68339,
+            "link_clicks": 61,
+            "reach": 55278,
+            "clicks": 131,
+            "ctr": 0.19,
             "hasReach": true
           },
           {
             "name": "FLORATIL ADULTO NACIONAL Farmatodo",
-            "impressions": 31911,
+            "impressions": 34124,
             "link_clicks": 11,
-            "reach": 30030,
-            "clicks": 128,
-            "ctr": 0.4,
+            "reach": 32155,
+            "clicks": 134,
+            "ctr": 0.39,
             "hasReach": true
           },
           {
             "name": "FLORATIL BABY PADRES NACIONAL Farmatodo",
-            "impressions": 30769,
+            "impressions": 33280,
             "link_clicks": 9,
-            "reach": 26799,
-            "clicks": 51,
+            "reach": 28751,
+            "clicks": 58,
             "ctr": 0.17,
             "hasReach": true
           },
           {
-            "name": "FLORATIL BABY PADRES NACIONAL La rebaja",
-            "impressions": 25725,
-            "link_clicks": 6,
-            "reach": 23682,
-            "clicks": 102,
-            "ctr": 0.4,
+            "name": "FLORATIL ADULTO NACIONAL LaRebaja",
+            "impressions": 28351,
+            "link_clicks": 5,
+            "reach": 25967,
+            "clicks": 98,
+            "ctr": 0.35,
             "hasReach": true
           },
           {
-            "name": "FLORATIL ADULTO NACIONAL LaRebaja",
-            "impressions": 25643,
-            "link_clicks": 5,
-            "reach": 23358,
-            "clicks": 94,
-            "ctr": 0.37,
+            "name": "FLORATIL BABY PADRES NACIONAL La rebaja",
+            "impressions": 27662,
+            "link_clicks": 8,
+            "reach": 25763,
+            "clicks": 113,
+            "ctr": 0.41,
             "hasReach": true
           }
         ],
         "TikTok": [
           {
             "name": "Floratil Traffic Navidad1",
-            "impressions": 255388,
-            "link_clicks": 97223,
+            "impressions": 290397,
+            "link_clicks": 109979,
             "reach": 0,
-            "clicks": 97223,
-            "ctr": 38.07,
+            "clicks": 109979,
+            "ctr": 37.87,
             "hasReach": false
           },
           {
             "name": "Floratil Traffic Post 2",
-            "impressions": 3613,
-            "link_clicks": 683,
+            "impressions": 4545,
+            "link_clicks": 794,
             "reach": 0,
-            "clicks": 683,
-            "ctr": 18.9,
+            "clicks": 794,
+            "ctr": 17.47,
             "hasReach": false
           },
           {
             "name": "Floratil Traffic Post 5",
-            "impressions": 2752,
-            "link_clicks": 543,
+            "impressions": 3556,
+            "link_clicks": 647,
             "reach": 0,
-            "clicks": 543,
-            "ctr": 19.73,
+            "clicks": 647,
+            "ctr": 18.19,
             "hasReach": false
           },
           {
             "name": "Floratil Traffic Navidad2",
-            "impressions": 288,
-            "link_clicks": 51,
+            "impressions": 301,
+            "link_clicks": 52,
             "reach": 0,
-            "clicks": 51,
-            "ctr": 17.71,
+            "clicks": 52,
+            "ctr": 17.28,
             "hasReach": false
           },
           {
