@@ -1,6 +1,6 @@
 {
   "source": "Meta+TikTok reach mensual único",
-  "updated": "2026-12-04T22:57:05.616Z",
+  "updated": "2026-12-05T22:06:38.651Z",
   "months": {
     "2025-05": {
       "May25_CO_AxonPharma_MARIMER_FB/IG_Awareness": {
@@ -774,32 +774,36 @@
     },
     "2026-12": {
       "Dic26_CO_AxonPharma_MARIMER_FB/IG_Awareness_$1,280,000_01-31Dic-PATROCINADO": {
-        "reach": 163113,
-        "freq": 1.3149
+        "reach": 192911,
+        "freq": 1.3705
       },
       "Dic26_CO_AxonPharma_MARIMER_FB/IG_Traffic $6,400,000-01-31Dic": {
-        "reach": 106874,
-        "freq": 1.4361
+        "reach": 121222,
+        "freq": 1.5551
       },
       "Dic26_CO_AxonPharma_A-CERUMEN_FB/IG_Traffic_$3,360,000_01-31Dic": {
-        "reach": 105733,
-        "freq": 1.2551
+        "reach": 125826,
+        "freq": 1.2726
       },
       "Dic26_CO_AxonPharma_FLORATIL_FB/IG_Awareness_$5,600,00-01-31Dic": {
-        "reach": 546071,
-        "freq": 1.5365
+        "reach": 639616,
+        "freq": 1.6352
       },
       "Dic26_CO_AxonPharma_FLORATIL_FB/IG_Traffic_$6,656,000-01-31Dic": {
-        "reach": 128650,
-        "freq": 1.2896
+        "reach": 147859,
+        "freq": 1.3395
+      },
+      "Dic26_AXONPHARMA_A-Cerumen_Traffic_$588_04-31Dic": {
+        "reach": 27105,
+        "freq": 5.062
       },
       "Dic26_AXONPHARMA_Marimer_Traffic_$914.69_01-31Dic": {
-        "reach": 108282,
-        "freq": 3.0748
+        "reach": 153170,
+        "freq": 2.9411
       },
       "Dic26_AXONPHARMA_Floratil_Traffic_$1,372.03_01-31Dic": {
-        "reach": 92772,
-        "freq": 3.2174
+        "reach": 116731,
+        "freq": 3.1993
       }
     }
   }
